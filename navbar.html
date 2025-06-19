@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+
+
+    <style>
+        .display {
+            display: block;
+        }
+
+        .af {
+            display: none ;
+        }
+        .menu{
+            display: none;
+        }
+        #checkbox{
+                display: none;
+            }
+
+        @media screen and (max-width:767px) {
+            .display {
+                display: none !important;
+            }
+
+           
+           
+            .af{
+                display: none ;
+                position: fixed;
+                background-color: rgba(19, 170, 229, 0.912);
+                width: 100%;
+                
+                right: 100%;
+                top: 90px;
+                text-align: center;
+             
+               transition: all 2s;
+               flex-direction: column;
+            }
+            .af li{
+                display: flex;
+                justify-content: space-between;
+                padding: 5px 0px;
+                border-bottom: 1px solid ;
+                align-items: center;
+            }
+            .af i{
+                background-color: blue;
+                padding: 5px;
+                color: white;
+
+            }
+          
+            
+
+            #checkbox:checked ~ .af {
+               
+                right: 0;
+            }
+
+            p {
+                color: red;
+            }
+            .menu{
+                display: block;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <div class="header">
+            <div class="logo-image">
+                <img src="./assets/images/logo.png" alt="logoimage">
+            </div>
+            <div class="sub-header">
+                <div class="nav">
+                    <input type="checkbox" class="check" id="checkbox">
+                    
+                    <ul class="display">
+                        <li> <a href=""> Home</a></li>
+                        <li> <a href="">Flight</a> </li>
+                        <li> <a href="">Car</a></li>
+                        <li> <a href="">Hotel</a></li>
+                        <li><a href="">Tour Package</a></li>
+                        <li><a href=""> Pages</a></li>
+                        <li> <a href="">News</a></li>
+                    </ul>
+                    <ul class="af">
+                        <li><span> <a href="">home</a></span> <span><i class="fa-solid fa-chevron-right"></i></span></li>
+                        <li><span> <a href="">Flight</a></span> <span><i class="fa-solid fa-chevron-right"></i></span></li>
+                        <li><span> <a href="">Car</a></span> <span><i class="fa-solid fa-chevron-right"></i></span></li>
+                        <li><span> <a href="">Hotel</a></span> <span><i class="fa-solid fa-chevron-right"></i></span></li>
+                        <li><span> <a href="">Tour package</a></span> </li>
+                        <li><span> <a href="">Pages</a></span> <span><i class="fa-solid fa-chevron-right"></i></span></li>
+                        <li><span> <a href="">News</a></span> <span><i class="fa-solid fa-chevron-right"></i></span></li>
+                        
+                     <ul>
+
+                       
+                    
+                   
+                      
+               
+                </div>
+               
+                <!-- <label for="checkbox" class="menu">   <i class="fa-solid fa-bars"></i></label>  -->
+            
+                <!-- <div class="sub-nav">
+                    <div class="icon">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                    <div class="form">
+                        <div class="login">
+                            <a href="">
+                                <h4>Login</h4>
+                            </a>
+                        </div>
+                        <div class="bck-slash">
+                            <h4>/</h4>
+                        </div>
+                        <div class="signup">
+
+                            <a href="">
+                                <h4>Signup</h4>
+                            </a>
+
+                        </div>
+
+
+
+                    </div>
+                </div> -->
+            </div>
+        </div>
+    </div>
+
+   
+</body>
+
+</html>
